@@ -1,8 +1,13 @@
 name: r-formative
 channels:
   - conda-forge
+  - bioconda
   - defaults
 dependencies:
   - r-base
   - r-tidyverse
+  - r-haven
+  - r-readr
+  - r-janitor
+  - snakemake
 prefix: /home/om25003/miniconda3/envs/r-formative
