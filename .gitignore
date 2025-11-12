@@ -1,5 +1,7 @@
 output/*
 data/*
+logs/*
+!logs/README.md
 !output/README.md
 !data/README.md
 .Rhistory
